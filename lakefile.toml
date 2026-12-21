@@ -1,0 +1,10 @@
+name = "KryptosFiniteImpossibility"
+version = "0.1.0"
+defaultTargets = ["KryptosFiniteImpossibility"]
+
+[leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "KryptosFiniteImpossibility"
+roots = ["KryptosFiniteImpossibility"]

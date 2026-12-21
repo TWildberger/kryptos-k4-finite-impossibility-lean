@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "Kryptos K4 Finite-Family Classical Cipher Impossibility Atlas in Pure-Init Lean 4"
+message: "If you use this formalization or exhaustive sweep harness, please cite it using the metadata from this file."
+type: software
+license:
+  - Apache-2.0
+  - MIT
+authors:
+  - given-names: Tyler
+    family-names: Wildberger
+    orcid: "https://orcid.org/0009-0004-8896-0539"
+repository-code: "https://github.com/TWildberger/kryptos-k4-finite-impossibility-lean"
+keywords:
+  - Lean 4
+  - formalized mathematics
+  - classical cryptanalysis
+  - Kryptos K4
+  - impossibility proofs
+  - polyalphabetic ciphers
+  - columnar transposition
+abstract: >-
+  Zero-sorry, zero-native_decide, zero-custom-axiom pure-Init Lean 4.36.0 formalization
+  (32 machine-checked theorems verified by leanchecker --fresh) and companion multi-core
+  vectorized Python sweep refuting 484,549,440 two-layer Columnar Transposition (widths 2..10,
+  all 4,037,912 column permutations) x Periodic Vigenere / Beaufort / Variant-Beaufort
+  (periods 1..20, both Sub->Trans and Trans->Sub orders) cipher configurations against
+  Kryptos K4's exact 97-character ciphertext and 24 official revealed plaintext cribs.
